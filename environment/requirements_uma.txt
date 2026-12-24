@@ -27,7 +27,7 @@ distlib==0.4.3
 e3nn==0.6.0
 fairchem-core==2.21.0
 fastapi==0.141.1
-filelock==3.29.0
+filelock==4.3.0
 fonttools==4.63.0
 frozenlist==1.8.0
 fsspec==2026.4.0
