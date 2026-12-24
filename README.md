@@ -154,6 +154,10 @@ geometries, compression trajectories, and energy tables are archived separately.
 Add the archive DOI here once deposited (Zenodo or figshare):
 `TODO-add-data-archive-DOI`.
 
+The `.gitignore` keeps the rebuildable environments, the bulk data and run
+output, and the copyrighted journal documents out of version control. Rebuild
+the environments from `environment/` and fetch the data from its archive DOI.
+
 ## Citation
 
 Cite the paper above. A machine-readable citation is in `CITATION.cff`; fill in

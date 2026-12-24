@@ -1,3 +1,10 @@
+# This repository tracks code, pinned requirements, and small example
+# structures only. The rules below keep three things out of version control:
+# the rebuildable virtual environments, the bulk data and run output (archived
+# separately; see "Data availability" in the README), and the copyrighted
+# journal documents. Reproduce the environments from environment/ and pull the
+# data archive from its DOI rather than expecting either here.
+
 # Python
 __pycache__/
 *.py[cod]
