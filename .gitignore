@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments (rebuild from environment/)
+envs/
+pzn_x86/
+pzn_uma/
+venv/
+.venv/
+
+# macOS archive cruft
+__MACOSX/
+.DS_Store
+._*
+
+# Bulk data and run output (archived separately; see Data availability)
+*.zip
+*.tar
+*.tar.gz
+results/
+seeds/
+*/logs/
+*.log
+slurm-*.out
+*.out
+
+# MLIP model checkpoints (downloaded on first use)
+*.model
+*.pt
+*.ckpt
+
+# Large documents (journal holds copyright on the published article)
+*.pdf
+*.docx
