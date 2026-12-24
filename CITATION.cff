@@ -5,18 +5,39 @@ type: software
 authors:
   - family-names: Khanna
     given-names: Ajay
-# TODO: add the full co-author list from the published paper
 repository-code: "https://github.com/Ajaykhanna/pzn-mlip-aggregates"
 license: MIT
 preferred-citation:
   type: article
   title: "Exciton Dynamics and Charge Diffusion in Supramolecular Porphyrin Polymers"
   journal: "Chemistry of Materials"
-  year: 2026            # TODO: confirm
-  # volume:             # TODO
-  # start:              # TODO first page
-  # doi:                # TODO add published DOI
+  year: 2026
+  month: 11
+  volume: 38
+  issue: 22
+  start: 11629
+  end: 11643
+  doi: "10.1021/acs.chemmater.6c02703"
+  publisher:
+    name: "American Chemical Society"
   authors:
+    - family-names: Tsironi
+      given-names: Ifigeneia
+    - family-names: Orcutt
+      given-names: Emma K.
+    - family-names: Khanna
+      given-names: Ajay
+    - family-names: Maleszka
+      given-names: Jarek A.
+    - family-names: King
+      given-names: Alexander J.
+    - family-names: Jones
+      given-names: Andrew C.
+    - family-names: Darbah
+      given-names: Daniel A.
+    - family-names: Tretiak
+      given-names: Sergei
+    - family-names: Grumstrup
+      given-names: Erik M.
     - family-names: Olivier
       given-names: Jean-Hubert
-    # TODO: add the full author list in order from the published paper
